@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rushendra SV — Partner & Service Delivery Lead</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:   #1B3A6B;
+  --blue:   #2E6DA4;
+  --teal:   #00A99D;
+  --gold:   #F0A500;
+  --light:  #EAF2FB;
+  --bg:     #F7F9FC;
+  --text:   #1C1C1C;
+  --muted:  #5A6478;
+  --border: #D6E4F0;
+  --white:  #FFFFFF;
+  --card-shadow: 0 2px 20px rgba(27,58,107,0.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;background:rgba(27,58,107,0.97);backdrop-filter:blur(12px);z-index:100;padding:0 2rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{color:#fff;font-family:'Playfair Display',serif;font-size:18px;font-weight:700;letter-spacing:.5px;text-decoration:none}
+.nav-links{display:flex;gap:2rem}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.5px;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,#0d2447 0%,#1B3A6B 55%,#1a4a6b 100%);min-height:100vh;display:flex;align-items:center;padding:80px 2rem 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2300A99D' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 340px;gap:4rem;align-items:center;width:100%}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,169,157,0.15);border:1px solid rgba(0,169,157,0.3);border-radius:100px;padding:6px 16px;margin-bottom:1.5rem}
+.hero-badge-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+.hero-badge span{font-size:12px;color:var(--teal);font-weight:500;letter-spacing:.5px;text-transform:uppercase}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:700;color:#fff;line-height:1.15;margin-bottom:.75rem}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-role{font-size:1.1rem;color:rgba(255,255,255,0.65);margin-bottom:1.5rem;font-weight:300}
+.hero-tagline{font-size:1rem;color:rgba(255,255,255,0.55);margin-bottom:2rem;max-width:520px;line-height:1.7}
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2.5rem}
+.pill{padding:5px 14px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.3px}
+.pill-teal{background:rgba(0,169,157,0.15);color:var(--teal);border:1px solid rgba(0,169,157,0.25)}
+.pill-gold{background:rgba(240,165,0,0.15);color:var(--gold);border:1px solid rgba(240,165,0,0.25)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{padding:12px 28px;background:var(--teal);color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;transition:all .2s;letter-spacing:.3px}
+.btn-primary:hover{background:#009089;transform:translateY(-1px)}
+.btn-outline{padding:12px 28px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.25);border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;text-decoration:none;transition:all .2s}
+.btn-outline:hover{background:rgba(255,255,255,0.08)}
+.hero-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:2rem;backdrop-filter:blur(10px)}
+.hero-stat{text-align:center;padding:.75rem 0}
+.hero-stat-num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold)}
+.hero-stat-label{font-size:12px;color:rgba(255,255,255,0.55);margin-top:2px;text-transform:uppercase;letter-spacing:.5px}
+.stat-divider{border:none;border-top:1px solid rgba(255,255,255,0.08);margin:.25rem 0}
+
+/* ── SECTIONS ── */
+section{padding:80px 2rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.section-label{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.4rem);font-weight:700;color:var(--navy);margin-bottom:.75rem}
+.section-subtitle{font-size:1rem;color:var(--muted);max-width:580px;margin-bottom:3rem}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.about-text p{font-size:.975rem;color:var(--muted);margin-bottom:1rem;line-height:1.75}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cert-card{background:var(--white);border:0.5px solid var(--border);border-radius:10px;padding:.85rem 1rem;display:flex;align-items:center;gap:10px;box-shadow:var(--card-shadow)}
+.cert-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.cert-icon.blue{background:#E6F1FB;color:#185FA5}
+.cert-icon.green{background:#EAF3DE;color:#3B6D11}
+.cert-icon.amber{background:#FAEEDA;color:#854F0B}
+.cert-name{font-size:12px;font-weight:600;color:var(--navy);line-height:1.3}
+.cert-body{font-size:11px;color:var(--muted)}
+.metrics-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:2rem}
+.metric{background:var(--white);border:0.5px solid var(--border);border-radius:12px;padding:1.2rem;text-align:center;box-shadow:var(--card-shadow)}
+.metric-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--blue)}
+.metric-label{font-size:11px;color:var(--muted);margin-top:3px;text-transform:uppercase;letter-spacing:.5px}
+
+/* ── PROJECTS ── */
+.projects-section{background:var(--white)}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.project-card{background:var(--bg);border:0.5px solid var(--border);border-radius:16px;overflow:hidden;transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(27,58,107,0.12)}
+.project-header{padding:1.25rem 1.25rem .75rem;border-bottom:0.5px solid var(--border)}
+.project-number{font-family:'DM Mono',monospace;font-size:11px;color:var(--teal);font-weight:500;letter-spacing:1px;margin-bottom:.4rem}
+.project-name{font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.project-type{font-size:11px;padding:2px 10px;border-radius:100px;display:inline-block;font-weight:500}
+.type-blue{background:#E6F1FB;color:#185FA5}
+.type-teal{background:#E1F5EE;color:#0F6E56}
+.type-amber{background:#FAEEDA;color:#854F0B}
+.type-purple{background:#EEEDFE;color:#3C3489}
+.type-coral{background:#FAECE7;color:#993C1D}
+.project-body{padding:1rem 1.25rem;flex:1}
+.project-desc{font-size:.875rem;color:var(--muted);margin-bottom:1rem;line-height:1.65}
+.detail-row{display:flex;align-items:flex-start;gap:8px;margin-bottom:.5rem}
+.detail-dot{width:5px;height:5px;border-radius:50%;background:var(--teal);margin-top:8px;flex-shrink:0}
+.detail-text{font-size:.82rem;color:var(--text);line-height:1.5}
+.project-tech{display:flex;flex-wrap:wrap;gap:5px;margin-top:1rem}
+.tech-tag{font-size:11px;padding:2px 8px;background:var(--light);color:var(--blue);border-radius:4px;font-family:'DM Mono',monospace}
+.project-footer{padding:.85rem 1.25rem;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.project-client{font-size:11px;color:var(--muted)}
+.project-link{display:inline-flex;align-items:center;gap:5px;padding:6px 14px;background:var(--navy);color:#fff;border-radius:6px;font-size:12px;font-weight:500;text-decoration:none;transition:background .2s}
+.project-link:hover{background:var(--blue)}
+.project-link svg{width:11px;height:11px}
+
+/* ── EXPERIENCE TIMELINE ── */
+.timeline{position:relative;padding-left:2rem}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:0;width:2px;background:linear-gradient(to bottom,var(--teal),var(--border))}
+.tl-item{position:relative;margin-bottom:2rem;padding-left:1.5rem}
+.tl-dot{position:absolute;left:-1.95rem;top:6px;width:14px;height:14px;border-radius:50%;background:var(--white);border:2px solid var(--teal)}
+.tl-company{font-size:.95rem;font-weight:600;color:var(--navy)}
+.tl-role{font-size:.875rem;color:var(--blue);margin:.1rem 0}
+.tl-period{font-size:.78rem;color:var(--teal);font-family:'DM Mono',monospace;margin-bottom:.5rem}
+.tl-desc{font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* ── CONTACT ── */
+.contact-section{background:linear-gradient(135deg,#0d2447,#1B3A6B)}
+.contact-inner{max-width:700px;margin:0 auto;text-align:center}
+.contact-inner .section-title{color:#fff}
+.contact-inner .section-subtitle{color:rgba(255,255,255,0.6);margin:0 auto 2.5rem}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-bottom:2rem}
+.contact-item{display:flex;align-items:center;gap:8px;padding:10px 20px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:8px;color:rgba(255,255,255,0.85);text-decoration:none;font-size:13px;transition:all .2s}
+.contact-item:hover{background:rgba(255,255,255,0.12)}
+.contact-item svg{width:15px;height:15px;opacity:.7}
+.visa-badge{display:inline-block;padding:8px 20px;background:rgba(240,165,0,0.15);border:1px solid rgba(240,165,0,0.3);border-radius:100px;font-size:12px;color:var(--gold);font-weight:500;letter-spacing:.5px}
+
+/* ── FOOTER ── */
+footer{background:#0d2447;padding:1.5rem 2rem;text-align:center;font-size:12px;color:rgba(255,255,255,0.3)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  .hero-inner{grid-template-columns:1fr}.hero-card{display:none}
+  .about-grid{grid-template-columns:1fr}.metrics-row{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+}
+
+/* ── SCROLL ANIMATIONS ── */
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.visible{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Rushendra SV</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="hero-badge-dot"></span><span>Available for new opportunities</span></div>
+      <h1>Rushendra <em>SV</em></h1>
+      <div class="hero-role">Partner · Service Delivery Lead · Strategic IT Leader</div>
+      <div class="hero-tagline">15+ years driving transformational IT programs across Fortune 500 organizations — from SAP S/4 HANA to Gen-AI, Agile to Enterprise Architecture.</div>
+      <div class="hero-pills">
+        <span class="pill pill-teal">SAFe® 6.0 Certified</span>
+        <span class="pill pill-teal">Certified Scrum Master</span>
+        <span class="pill pill-gold">Six Sigma Green Belt</span>
+        <span class="pill pill-gold">SAP Activate Certified</span>
+        <span class="pill pill-teal">US Business VISA · 2028</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-stat"><div class="hero-stat-num">15+</div><div class="hero-stat-label">Years Experience</div></div>
+      <hr class="stat-divider">
+      <div class="hero-stat"><div class="hero-stat-num">$30M+</div><div class="hero-stat-label">Revenue Generated</div></div>
+      <hr class="stat-divider">
+      <div class="hero-stat"><div class="hero-stat-num">4.6 / 5</div><div class="hero-stat-label">CSAT Score</div></div>
+      <hr class="stat-divider">
+      <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">On-Time Delivery</div></div>
+      <hr class="stat-divider">
+      <div class="hero-stat"><div class="hero-stat-num">40+</div><div class="hero-stat-label">Team Members Led</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">Who I am</div>
+    <h2 class="section-title">Strategic IT Leader & Delivery Expert</h2>
+    <div class="about-grid fade-up">
+      <div class="about-text">
+        <p>I am a Certified Project Management Professional with over 15 years of experience driving transformational IT initiatives across Fortune 500 organizations including Tata Technologies, Amazon India, Pearson, Genpact (GE Energy), Accenture, and ISG Advisory.</p>
+        <p>My expertise spans the full delivery spectrum — from SAP S/4 HANA enterprise implementations to Agile Release Train management, from building 50+ Tableau dashboards to designing Gen-AI business transformation roadmaps with P&L impact and ROI modeling.</p>
+        <p>I operate at the intersection of <strong>technology, people, and business outcomes</strong> — translating complex enterprise requirements into delivered products that generate measurable value.</p>
+        <div class="cert-grid" style="margin-top:1.5rem">
+          <div class="cert-card"><div class="cert-icon blue">✦</div><div><div class="cert-name">Leading SAFe® 6.0</div><div class="cert-body">Scaled Agile Inc.</div></div></div>
+          <div class="cert-card"><div class="cert-icon green">✦</div><div><div class="cert-name">Certified Scrum Master</div><div class="cert-body">Scrum Alliance</div></div></div>
+          <div class="cert-card"><div class="cert-icon amber">✦</div><div><div class="cert-name">Six Sigma Green Belt</div><div class="cert-body">Process Excellence</div></div></div>
+          <div class="cert-card"><div class="cert-icon blue">✦</div><div><div class="cert-name">SAP Activate Certified</div><div class="cert-body">S/4 HANA · MM · FICO · SD</div></div></div>
+        </div>
+      </div>
+      <div>
+        <div style="background:var(--white);border:0.5px solid var(--border);border-radius:16px;padding:1.5rem;box-shadow:var(--card-shadow)">
+          <div style="font-size:.85rem;font-weight:600;color:var(--navy);margin-bottom:1rem;letter-spacing:.5px;text-transform:uppercase">Core Expertise</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>P&L Management & Account Growth</span><span style="color:var(--teal);font-weight:600">Expert</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:95%;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:2px"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>SAFe / Agile / Scrum Delivery</span><span style="color:var(--teal);font-weight:600">Expert</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:96%;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:2px"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>SAP S/4 HANA Implementation</span><span style="color:var(--teal);font-weight:600">Expert</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:92%;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:2px"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>Tableau / Power BI / Data Viz</span><span style="color:var(--blue);font-weight:600">Advanced</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:88%;background:linear-gradient(90deg,var(--blue),#5CA8D4);border-radius:2px"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>Gen-AI Strategy & Implementation</span><span style="color:var(--gold);font-weight:600">Strong</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:80%;background:linear-gradient(90deg,var(--gold),#f5c842);border-radius:2px"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px"><span>Cloud Platforms (AWS / Azure / GCP)</span><span style="color:var(--blue);font-weight:600">Advanced</span></div>
+              <div style="height:4px;background:var(--border);border-radius:2px"><div style="height:100%;width:82%;background:linear-gradient(90deg,var(--blue),#5CA8D4);border-radius:2px"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="metrics-row" style="margin-top:1rem">
+          <div class="metric"><div class="metric-num">8+</div><div class="metric-label">Fortune 500 Clients</div></div>
+          <div class="metric"><div class="metric-num">$375K</div><div class="metric-label">Budget Saved</div></div>
+          <div class="metric"><div class="metric-num">7</div><div class="metric-label">Companies Led</div></div>
+          <div class="metric"><div class="metric-num">50+</div><div class="metric-label">BI Dashboards Built</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-section">
+  <div class="section-inner">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title">Featured Work & Projects</h2>
+    <p class="section-subtitle">Real deliverables across enterprise IT, product management, data analytics, and Gen-AI strategy.</p>
+    <div class="project-grid fade-up">
+
+      <!-- 01 E-TEXT APP -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">PROJECT 01</div>
+          <div class="project-name">Pearson E-Text Application</div>
+          <span class="project-type type-blue">Product Management · EdTech</span>
+        </div>
+        <div class="project-body">
+          <div class="project-desc">Led end-to-end delivery of Pearson's digital textbook platform — a global e-learning product serving students across North America, Europe, Asia, and MENA. Managed the complete product lifecycle from requirements gathering to production deployment.</div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Managed cross-functional teams of developers, QA engineers, UX designers, and content teams across 3 geographical locations</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Coordinated 4 PI Planning sessions and executed ART SYNC with Scrum Masters, Product Owners, and Technical Leads</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Platform serves millions of students — modernized from legacy to BigCommerce + Salesforce architecture</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Delivered 100% on-time with zero critical post-launch defects reported in first 90 days</div></div>
+          <div class="project-tech"><span class="tech-tag">BigCommerce</span><span class="tech-tag">Salesforce</span><span class="tech-tag">SAFe</span><span class="tech-tag">Jira</span><span class="tech-tag">Azure DevOps</span></div>
+        </div>
+        <div class="project-footer">
+          <span class="project-client">Client · Pearson India Ltd</span>
+          <a href="https://tinyurl.com/E-text-app" target="_blank" class="project-link">
+            View Project
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 02 PROJECT ELL -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">PROJECT 02</div>
+          <div class="project-name">English Language Learning (ELL) Platform</div>
+          <span class="project-type type-teal">Platform Modernization · EdTech</span>
+        </div>
+        <div class="project-body">
+          <div class="project-desc">Enterprise-scale English Language Learning application modernization for Pearson — a global platform serving ESL learners across Europe, Asia-Pacific, and MENA regions. Full Agile transformation from waterfall delivery model.</div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Oversaw platform serving Europe, Asia, and MENA regions — concurrent multi-geography rollout management</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Defined scope, timeline, and budget allocation across development, QA, and design functions</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Submitted bi-weekly C-suite status reports; maintained alignment across 15+ stakeholder groups</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Led integration between Salesforce CRM and custom LMS — seamless user data and subscription management</div></div>
+          <div class="project-tech"><span class="tech-tag">Salesforce</span><span class="tech-tag">LMS</span><span class="tech-tag">Agile</span><span class="tech-tag">PI Planning</span><span class="tech-tag">Scrum</span></div>
+        </div>
+        <div class="project-footer">
+          <span class="project-client">Client · Pearson India Ltd</span>
+          <a href="https://tinyurl.com/PROJECT-ELL" target="_blank" class="project-link">
+            View Project
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 03 GEN-AI DECK -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">PROJECT 03</div>
+          <div class="project-name">Gen-AI Transformation Consultation Deck</div>
+          <span class="project-type type-purple">Gen-AI Strategy · Budget & ROI</span>
+        </div>
+        <div class="project-body">
+          <div class="project-desc">Comprehensive executive-level consultation deck designed to guide enterprise clients through Generative AI adoption — covering use case identification, phased implementation roadmap, budget planning, and detailed ROI projections with 3-year financial models.</div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Full business case framework: Current-state assessment, AI maturity scoring, gap analysis, and transformation roadmap</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Detailed ROI model: Cost avoidance, productivity gains, revenue uplift — with payback period calculations</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Implementation budget breakdown: Licensing, integration, change management, training, and ongoing OpEx</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Risk register, governance framework, and AI ethics considerations for enterprise deployment</div></div>
+          <div class="project-tech"><span class="tech-tag">Gen-AI</span><span class="tech-tag">ROI Modeling</span><span class="tech-tag">Executive Strategy</span><span class="tech-tag">Change Mgmt</span></div>
+        </div>
+        <div class="project-footer">
+          <span class="project-client">Tata Technologies / Advisory</span>
+          <a href="https://tinyurl.com/Gen-AI-Deck" target="_blank" class="project-link">
+            View Deck
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 04 SCM TABLEAU DASHBOARD -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">PROJECT 04</div>
+          <div class="project-name">SCM Tableau Analytics Dashboard</div>
+          <span class="project-type type-amber">Data Visualization · Supply Chain BI</span>
+        </div>
+        <div class="project-body">
+          <div class="project-desc">Enterprise-scale Supply Chain Management analytics dashboard built on Tableau Server — providing real-time visibility into procurement, inventory, order fulfilment, and supplier performance across global operations. Presented to C-suite at Marriott, Westpac, and Hess Corporation.</div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Migrated 20+ manual Excel reports to live enterprise Tableau dashboards — eliminated 40 hours/week of manual reporting</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Real-time KPIs: Supplier OTIF %, inventory turnover, PO cycle time, demand forecast accuracy</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Connected to SAP ERP, Oracle, and legacy SQL data sources via Informatica IICS integration layer</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Deployed on Tableau Server (enterprise admin); 300+ daily active users across supply chain teams</div></div>
+          <div class="project-tech"><span class="tech-tag">Tableau</span><span class="tech-tag">SAP ERP</span><span class="tech-tag">Informatica</span><span class="tech-tag">SQL</span><span class="tech-tag">Power BI</span></div>
+        </div>
+        <div class="project-footer">
+          <span class="project-client">ISG Advisory — Marriott · Westpac · Hess</span>
+          <a href="https://tinyurl.com/SCMTABLEAU-DASHBOARD" target="_blank" class="project-link">
+            View Dashboard
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 05 PROJECT PLANS & DESIGNS -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">PROJECT 05</div>
+          <div class="project-name">Enterprise Project Plans & Architecture Designs</div>
+          <span class="project-type type-coral">Project Governance · Architecture</span>
+        </div>
+        <div class="project-body">
+          <div class="project-desc">A curated collection of enterprise project planning artefacts, architecture blueprints, and governance frameworks from live Fortune 500 engagements — covering SAP implementations, cloud migrations, integration architecture, and Agile transformation programs.</div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">SAP S/4 HANA project charter, WBS, resource plans, RAID logs — full lifecycle from initiation to go-live</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Agile transformation roadmap: ART structure, PI cadence design, team topology, and metrics framework</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">Cloud migration architecture: AWS/Azure hybrid designs with integration patterns and security models</div></div>
+          <div class="detail-row"><div class="detail-dot"></div><div class="detail-text">P&L models, budget forecasts, and resource utilization trackers used in $8–12M annual portfolios</div></div>
+          <div class="project-tech"><span class="tech-tag">MS Project</span><span class="tech-tag">Smartsheets</span><span class="tech-tag">Jira</span><span class="tech-tag">AWS</span><span class="tech-tag">SAP</span><span class="tech-tag">Azure DevOps</span></div>
+        </div>
+        <div class="project-footer">
+          <span class="project-client">Multiple Fortune 500 Clients</span>
+          <a href="https://tinyurl.com/Project-Plans-Designs" target="_blank" class="project-link">
+            View Plans
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label">Career Journey</div>
+    <h2 class="section-title">Professional Experience</h2>
+    <p class="section-subtitle">15+ years across strategy, delivery, and transformation — from Bengaluru to Jakarta.</p>
+    <div class="timeline fade-up">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Tata Technologies — Bengaluru, India</div>
+        <div class="tl-role">Partner · Service Delivery Lead</div>
+        <div class="tl-period">OCT 2024 – PRESENT</div>
+        <div class="tl-desc">Managing 3–4 enterprise clients with $8–12M combined annual revenue. Driving 25–30% YoY account growth, maintaining CSAT 4.6/5.0, leading 25–40 member teams with zero attrition. Generated $500K+ incremental profit through operational efficiency initiatives.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Amazon India Pvt Ltd — Bengaluru, India</div>
+        <div class="tl-role">Technical Project Manager / Release Train Engineer (RTE)</div>
+        <div class="tl-period">FEB 2024 – OCT 2024</div>
+        <div class="tl-desc">Led Agile Release Trains of 25+ members for global e-commerce modernization. Conducted PI planning, sprint ceremonies, executive dashboards, and cross-geo stakeholder reporting.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Pearson India Ltd — Bengaluru, India</div>
+        <div class="tl-role">Project Manager · Integrations, Enterprise Apps & Digital Products</div>
+        <div class="tl-period">JUL 2021 – DEC 2023</div>
+        <div class="tl-desc">Managed Pearson+ and ELL platform modernization across Europe, Asia, MENA. Executed 4 PI Planning sessions. Led SAP MM & WM SCM enhancement for Spirit Aero Systems.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Genpact India Pvt Ltd — Bengaluru, India</div>
+        <div class="tl-role">Senior Manager · Digital & Technology, Analytics & SAP S/4 HANA</div>
+        <div class="tl-period">JUL 2017 – MAR 2020</div>
+        <div class="tl-desc">Generated $30M revenue for GE Energy client. Saved $375K against $1.7M project budget. Managed $250K R&R fund. Led 22-member teams with 100% on-time delivery on SAP S/4 HANA implementations.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Information Services Group (ISG) — Bengaluru, India</div>
+        <div class="tl-role">Senior Analyst · Client Advisory Services</div>
+        <div class="tl-period">SEP 2013 – JUL 2016</div>
+        <div class="tl-desc">Delivered 50+ enterprise Tableau dashboards for Marriott Hotels, Westpac Bank, and Hess Corporation. Implemented and administered Tableau Server at enterprise scale. Migrated all Excel reports to live enterprise data sources.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Lippo Group LLC — Jakarta, Indonesia</div>
+        <div class="tl-role">Project Management Consultant · SAP Implementation & BI</div>
+        <div class="tl-period">AUG 2016 – MAR 2017</div>
+        <div class="tl-desc">Led 5-person team for enterprise-wide SAP implementation evaluation across retail and real estate divisions. Delivered comprehensive gap analysis and strategic recommendations report.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-company">Accenture Services — Bengaluru, India</div>
+        <div class="tl-role">Functional Consultant · SAP MM & Supply Chain</div>
+        <div class="tl-period">NOV 2007 – AUG 2013</div>
+        <div class="tl-desc">Managed end-to-end O2C process for NCR (ATM Manufacturing). RFQ, PO creation, contract management, invoicing. Drove operational excellence and maintained consistent CSAT scores across 6 years of client delivery.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="contact-inner">
+    <div class="section-label" style="color:var(--teal)">Let's connect</div>
+    <h2 class="section-title">Open to New Opportunities</h2>
+    <p class="section-subtitle">Available for senior delivery, partner-level, and strategic IT leadership roles — domestically and internationally.</p>
+    <div class="contact-links">
+      <a href="mailto:rushendra.bi@gmail.com" class="contact-item">
+        <svg viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M1 5l7 5 7-5" stroke="currentColor" stroke-width="1.2"/></svg>
+        rushendra.bi@gmail.com
+      </a>
+      <a href="tel:+919886100143" class="contact-item">
+        <svg viewBox="0 0 16 16" fill="none"><path d="M3 2h3l1.5 3.5L6 7s1 2 3 3l1.5-1.5L14 10v3a1 1 0 01-1 1C5 14 2 7 2 3a1 1 0 011-1z" stroke="currentColor" stroke-width="1.2"/></svg>
+        +91 9886100143
+      </a>
+      <a href="https://linkedin.com/in/rushendra-s-in" target="_blank" class="contact-item">
+        <svg viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M4 6v5M4 4v.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M8 11V8.5C8 7.5 9 6 11 7.5V11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        LinkedIn Profile
+      </a>
+    </div>
+    <div class="visa-badge">🌐 &nbsp;US Business VISA · Valid till 2028 · Open to International Roles</div>
+    <div style="margin-top:1.5rem">
+      <div style="font-size:11px;color:rgba(255,255,255,0.35);letter-spacing:1px;text-transform:uppercase;margin-bottom:.75rem">Portfolio Links</div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+        <a href="https://tinyurl.com/E-text-app" target="_blank" style="font-size:11px;color:rgba(255,255,255,0.45);text-decoration:none;border:0.5px solid rgba(255,255,255,0.1);padding:4px 10px;border-radius:4px;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,0.8)'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">E-Text App</a>
+        <a href="https://tinyurl.com/PROJECT-ELL" target="_blank" style="font-size:11px;color:rgba(255,255,255,0.45);text-decoration:none;border:0.5px solid rgba(255,255,255,0.1);padding:4px 10px;border-radius:4px;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,0.8)'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Project ELL</a>
+        <a href="https://tinyurl.com/Gen-AI-Deck" target="_blank" style="font-size:11px;color:rgba(255,255,255,0.45);text-decoration:none;border:0.5px solid rgba(255,255,255,0.1);padding:4px 10px;border-radius:4px;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,0.8)'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Gen-AI Deck</a>
+        <a href="https://tinyurl.com/SCMTABLEAU-DASHBOARD" target="_blank" style="font-size:11px;color:rgba(255,255,255,0.45);text-decoration:none;border:0.5px solid rgba(255,255,255,0.1);padding:4px 10px;border-radius:4px;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,0.8)'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">SCM Dashboard</a>
+        <a href="https://tinyurl.com/Project-Plans-Designs" target="_blank" style="font-size:11px;color:rgba(255,255,255,0.45);text-decoration:none;border:0.5px solid rgba(255,255,255,0.1);padding:4px 10px;border-radius:4px;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,0.8)'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Project Plans</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rushendra SV · Partner & Service Delivery Lead · Bengaluru, Karnataka · Built with purpose
+</footer>
+
+<script>
+const obs = new IntersectionObserver(els => els.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.15 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
